@@ -1,0 +1,10 @@
+void print_forward(Node* head)
+{
+    Node* temp = head;
+
+    while (temp != NULL)
+    {
+        cout << temp->val << " ";
+        temp = temp->next;
+    }
+}
